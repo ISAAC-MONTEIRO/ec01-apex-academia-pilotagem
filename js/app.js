@@ -10,13 +10,13 @@
 document.documentElement.classList.add('js');
 
 /* ------------------------------------------------------------------
- * Cursos. O PDF pede as opções JavaScript, Python e Java; na interface
- * elas viram três cursos de pilotagem, mapeados 1:1 (ver README).
+ * Cursos do enunciado (select com JavaScript, Python e Java).
+ * Cada curso tem a cor de um composto de pneu, usada no grid e nos relatórios.
  * ------------------------------------------------------------------ */
 const CURSOS = {
-  'Fórmula Base':            { pneu: 'soft',   composto: 'Macio', original: 'JavaScript' },
-  'Telemetria e Engenharia': { pneu: 'medium', composto: 'Médio', original: 'Python' },
-  'Estratégia de Corrida':   { pneu: 'hard',   composto: 'Duro',  original: 'Java' },
+  JavaScript: { pneu: 'soft',   composto: 'Macio' },
+  Python:     { pneu: 'medium', composto: 'Médio' },
+  Java:       { pneu: 'hard',   composto: 'Duro' },
 };
 const NOMES_CURSOS = Object.keys(CURSOS);
 
@@ -484,14 +484,14 @@ const atualizarTudo = () => {
  * Dados ilustrativos (fictícios, só para demonstração)
  * ================================================================== */
 const DADOS_ILUSTRATIVOS = [
-  { nome: 'Lívia Andrade',    idade: 19, curso: 'Fórmula Base',            notaFinal: 8.7 },
-  { nome: 'Rafael Tavares',   idade: 22, curso: 'Estratégia de Corrida',   notaFinal: 6.4 },
-  { nome: 'Beatriz Moura',    idade: 17, curso: 'Telemetria e Engenharia', notaFinal: 9.3 },
-  { nome: 'Caio Fernandes',   idade: 24, curso: 'Fórmula Base',            notaFinal: 7.0 },
-  { nome: 'Helena Prado',     idade: 21, curso: 'Telemetria e Engenharia', notaFinal: 5.8 },
-  { nome: 'Otávio Reis',      idade: 18, curso: 'Estratégia de Corrida',   notaFinal: 7.9 },
-  { nome: 'Marina Coutinho',  idade: 26, curso: 'Fórmula Base',            notaFinal: 9.6 },
-  { nome: 'Diego Salles',     idade: 20, curso: 'Telemetria e Engenharia', notaFinal: 6.9 },
+  { nome: 'Lívia Andrade',    idade: 19, curso: 'JavaScript', notaFinal: 8.7 },
+  { nome: 'Rafael Tavares',   idade: 22, curso: 'Java',       notaFinal: 6.4 },
+  { nome: 'Beatriz Moura',    idade: 17, curso: 'Python',     notaFinal: 9.3 },
+  { nome: 'Caio Fernandes',   idade: 24, curso: 'JavaScript', notaFinal: 7.0 },
+  { nome: 'Helena Prado',     idade: 21, curso: 'Python',     notaFinal: 5.8 },
+  { nome: 'Otávio Reis',      idade: 18, curso: 'Java',       notaFinal: 7.9 },
+  { nome: 'Marina Coutinho',  idade: 26, curso: 'JavaScript', notaFinal: 9.6 },
+  { nome: 'Diego Salles',     idade: 20, curso: 'Python',     notaFinal: 6.9 },
 ];
 
 $('#btn-demo').addEventListener('click', function () {
@@ -591,5 +591,4 @@ $$('[data-foto]').forEach((slot) => {
 
 /* Início */
 atualizarTudo();
-console.log('[Apex] Sistema pronto. Cursos (interface → enunciado):',
-  Object.entries(CURSOS).map(([nome, c]) => `${nome} → ${c.original}`));
+console.log('[Apex] Sistema pronto. Cursos:', NOMES_CURSOS.join(', '));

@@ -6,7 +6,7 @@ Testes automatizados em Chrome (headless, puppeteer-core) sobre a página real, 
 
 | # | Requisito | Resultado | Evidência |
 |---|---|---|---|
-| 1 | Formulário com Nome, Idade, Curso (select, 3 opções) e Nota Final | Passa | Pop-up `#modal-aluno` |
+| 1 | Formulário com Nome, Idade, Curso (select: JavaScript, Python, Java) e Nota Final | Passa | Pop-up `#modal-aluno`; opções conferidas em 30/11/2026 |
 | 1 | Cadastrar adiciona à lista | Passa | 0 → 1 linha após cadastrar |
 | 1 | Registros em tabela com Editar e Excluir | Passa | Botões em todas as linhas |
 | 1 | Dados em memória (array de objetos) | Passa | `alunos[]`; somem ao recarregar |
@@ -16,7 +16,7 @@ Testes automatizados em Chrome (headless, puppeteer-core) sobre a página real, 
 | 3 | Mensagem ao salvar, editar e excluir | Passa | `console.log` + aviso visual nos três casos |
 | 4 | Aprovados / média das notas / média das idades | Passa | 4 de 8 · 7,2 · 21,0 anos (conferido à mão) |
 | 4 | Nomes em ordem alfabética | Passa | Ordem correta, respeitando acentos |
-| 4 | Quantidade por curso | Passa | 2 / 4 / 2 |
+| 4 | Quantidade por curso | Passa | Dados ilustrativos: JavaScript 3, Python 3, Java 2; ao cadastrar mais um aluno de Java, Java passa a 3 |
 | — | Docker | Passa | `docker build` ok; nginx responde 200 em todos os arquivos |
 | — | GitHub | Passa | Repositório publicado na conta pessoal |
 
@@ -31,7 +31,7 @@ Testes automatizados em Chrome (headless, puppeteer-core) sobre a página real, 
 | Sem rolagem horizontal em 1440, 768 e 390 px | Passa (0 px) |
 | Tabela vira cartões no celular | Passa |
 | Console sem erros | Passa |
-| Nenhum termo de programação na interface | Passa (cursos mapeados, ver README) |
+| Cursos com os nomes do enunciado no select, no grid e nos relatórios | Passa (30/11/2026) |
 | `prefers-reduced-motion` desliga animações | Implementado (regra CSS + remoção do SMIL) |
 
 ## Pendências

@@ -46,7 +46,7 @@ EC_01/
 
 | Exercício | Requisito | Implementação |
 |---|---|---|
-| 1 | Formulário com Nome (text), Idade (number), Curso (select), Nota Final (number) | `index.html`, `#modal-aluno` (pop-up) |
+| 1 | Formulário com Nome (text), Idade (number), Curso (select: JavaScript, Python, Java), Nota Final (number) | `index.html`, `#modal-aluno` (pop-up) |
 | 1 | "Cadastrar" adiciona à lista | `form.addEventListener('submit', …)` em `app.js` |
 | 1 | Registros em tabela, com Editar e Excluir por linha | `renderTabela()` em `app.js` |
 | 1 | Dados em memória (array de objetos) | `const alunos = []` em `app.js` |
@@ -63,17 +63,18 @@ EC_01/
 | 4 | Quantidade por curso | `Relatorios.quantidadePorCurso` (forEach + reduce) |
 | — | Versionado no GitHub e container Docker | repositório Git, `Dockerfile`, `docker-compose.yml`, `.devcontainer/` |
 
-### Cursos: mapeamento para o enunciado
+### Cursos
 
-O enunciado pede as opções JavaScript, Python e Java. Para manter a temática de
-automobilismo, cada opção virou um curso de pilotagem, com correspondência 1:1. O
-mapeamento está na constante `CURSOS` em `js/app.js` e aparece no console ao abrir a página.
+O `<select>` de curso tem as três opções do enunciado: JavaScript, Python e Java. Na
+temática de automobilismo, cada curso recebe a cor de um composto de pneu, que aparece
+ao lado do nome do aluno no grid e no relatório por curso. As cores ficam na constante
+`CURSOS` em `js/app.js`.
 
-| Na interface | No enunciado | Composto de pneu (cor) |
-|---|---|---|
-| Fórmula Base | JavaScript | Macio (vermelho) |
-| Telemetria e Engenharia | Python | Médio (amarelo) |
-| Estratégia de Corrida | Java | Duro (branco) |
+| Curso | Composto de pneu (cor) |
+|---|---|
+| JavaScript | Macio (vermelho) |
+| Python | Médio (amarelo) |
+| Java | Duro (branco) |
 
 ## Validações do formulário
 
