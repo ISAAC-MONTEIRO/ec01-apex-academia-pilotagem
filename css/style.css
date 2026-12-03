@@ -542,11 +542,12 @@ img, svg { display: block; max-width: 100%; }
 
 /* filtro de relatórios */
 .reports[data-show]:not([data-show="todos"]) .report { display: none; }
-.reports[data-show="aprovados"] [data-grupo="aprovados"],
-.reports[data-show="medias"] [data-grupo="medias"],
-.reports[data-show="alfabetica"] [data-grupo="alfabetica"],
-.reports[data-show="cursos"] [data-grupo="cursos"] { display: grid; grid-column: 1 / -1; animation: pop .45s var(--ease) both; }
-.reports[data-show="medias"] [data-grupo="medias"] { grid-column: span 6; }
+/* .report[data-grupo] tem a mesma especificidade da regra acima e vem depois, então prevalece */
+.reports[data-show="aprovados"] .report[data-grupo="aprovados"],
+.reports[data-show="medias"] .report[data-grupo="medias"],
+.reports[data-show="alfabetica"] .report[data-grupo="alfabetica"],
+.reports[data-show="cursos"] .report[data-grupo="cursos"] { display: grid; grid-column: 1 / -1; animation: pop .45s var(--ease) both; }
+.reports[data-show="medias"] .report[data-grupo="medias"] { grid-column: span 6; }
 @keyframes pop { from { opacity: 0; translate: 0 1rem; } }
 
 @media (max-width: 64rem) {
@@ -554,7 +555,7 @@ img, svg { display: block; max-width: 100%; }
   .reports > .report:nth-child(1), .reports > .report:nth-child(5) { grid-column: 1 / -1; }
 }
 @media (max-width: 40rem) {
-  .report, .report--wide, .reports > .report:nth-child(n), .reports[data-show="medias"] [data-grupo="medias"] { grid-column: 1 / -1; }
+  .report, .report--wide, .reports > .report:nth-child(n), .reports[data-show="medias"] .report[data-grupo="medias"] { grid-column: 1 / -1; }
 }
 
 /* =====================================================================
