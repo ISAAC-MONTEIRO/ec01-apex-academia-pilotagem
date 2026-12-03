@@ -46,7 +46,7 @@ EC_01/
 
 | Exercício | Requisito | Implementação |
 |---|---|---|
-| 1 | Formulário com Nome (text), Idade (number), Curso (select: JavaScript, Python, Java), Nota Final (number) | `index.html`, `#modal-aluno` (pop-up) |
+| 1 | Formulário com Nome (text), Idade (number), Curso (select: Mecânico, Endurance, Protótipo, Engenheiro), Nota Final (number) | `index.html`, `#modal-aluno` (pop-up) |
 | 1 | "Cadastrar" adiciona à lista | `form.addEventListener('submit', …)` em `app.js` |
 | 1 | Registros em tabela, com Editar e Excluir por linha | `renderTabela()` em `app.js` |
 | 1 | Dados em memória (array de objetos) | `const alunos = []` em `app.js` |
@@ -65,22 +65,23 @@ EC_01/
 
 ### Cursos
 
-O `<select>` de curso tem as três opções do enunciado: JavaScript, Python e Java. Na
-temática de automobilismo, cada curso recebe a cor de um composto de pneu, que aparece
+O `<select>` de curso tem quatro opções, todas da área de corridas: Mecânico, Endurance,
+Protótipo e Engenheiro. Cada curso recebe a cor de um composto de pneu, que aparece
 ao lado do nome do aluno no grid e no relatório por curso. As cores ficam na constante
 `CURSOS` em `js/app.js`.
 
 | Curso | Composto de pneu (cor) |
 |---|---|
-| JavaScript | Macio (vermelho) |
-| Python | Médio (amarelo) |
-| Java | Duro (branco) |
+| Mecânico | Intermediário (verde) |
+| Endurance | Duro (branco) |
+| Protótipo | Macio (vermelho) |
+| Engenheiro | Médio (amarelo) |
 
 ## Validações do formulário
 
 - Nome: obrigatório, mínimo de 3 letras, só letras, espaço, apóstrofo ou hífen.
 - Idade: inteiro entre 10 e 99.
-- Curso: uma das três opções.
+- Curso: uma das quatro opções.
 - Nota final: de 0 a 10 (aceita vírgula ou ponto), arredondada a uma casa.
 
 ## Dados ilustrativos
@@ -90,7 +91,7 @@ Nomes e notas são inventados e não representam pessoas reais.
 
 ## Manutenção
 
-- **Cores e tipografia:** tokens no topo de `css/style.css` (`--accent`, `--soft`, `--medium`, `--hard`…).
+- **Cores e tipografia:** tokens no topo de `css/style.css` (`--accent`, `--soft`, `--medium`, `--hard`, `--inter`…).
 - **Novo curso:** acrescente a opção no `<select>` e uma entrada em `CURSOS` (`app.js`).
 - **Nota de corte:** `Aluno.NOTA_MINIMA` em `js/Aluno.js`.
 - **Fotos:** veja `assets/img/README.md`.

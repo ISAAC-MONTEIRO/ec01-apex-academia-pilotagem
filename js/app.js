@@ -10,13 +10,14 @@
 document.documentElement.classList.add('js');
 
 /* ------------------------------------------------------------------
- * Cursos do enunciado (select com JavaScript, Python e Java).
+ * Cursos da academia (select com Mecânico, Endurance, Protótipo e Engenheiro).
  * Cada curso tem a cor de um composto de pneu, usada no grid e nos relatórios.
  * ------------------------------------------------------------------ */
 const CURSOS = {
-  JavaScript: { pneu: 'soft',   composto: 'Macio' },
-  Python:     { pneu: 'medium', composto: 'Médio' },
-  Java:       { pneu: 'hard',   composto: 'Duro' },
+  'Mecânico':   { pneu: 'inter',  composto: 'Intermediário' },
+  'Endurance':  { pneu: 'hard',   composto: 'Duro' },
+  'Protótipo':  { pneu: 'soft',   composto: 'Macio' },
+  'Engenheiro': { pneu: 'medium', composto: 'Médio' },
 };
 const NOMES_CURSOS = Object.keys(CURSOS);
 
@@ -189,7 +190,7 @@ const validar = () => {
   if (idadeTexto === '') erros.push(['idade', 'Informe a idade.']);
   else if (!Number.isInteger(idade) || idade < 10 || idade > 99) erros.push(['idade', 'A idade deve ser um número inteiro entre 10 e 99.']);
 
-  if (!NOMES_CURSOS.includes(curso)) erros.push(['curso', 'Escolha um dos três cursos.']);
+  if (!NOMES_CURSOS.includes(curso)) erros.push(['curso', 'Escolha um dos quatro cursos.']);
 
   if (notaTexto === '') erros.push(['notaFinal', 'Informe a nota final.']);
   else if (Number.isNaN(nota) || nota < 0 || nota > 10) erros.push(['notaFinal', 'A nota vai de 0 a 10.']);
@@ -484,14 +485,14 @@ const atualizarTudo = () => {
  * Dados ilustrativos (fictícios, só para demonstração)
  * ================================================================== */
 const DADOS_ILUSTRATIVOS = [
-  { nome: 'Lívia Andrade',    idade: 19, curso: 'JavaScript', notaFinal: 8.7 },
-  { nome: 'Rafael Tavares',   idade: 22, curso: 'Java',       notaFinal: 6.4 },
-  { nome: 'Beatriz Moura',    idade: 17, curso: 'Python',     notaFinal: 9.3 },
-  { nome: 'Caio Fernandes',   idade: 24, curso: 'JavaScript', notaFinal: 7.0 },
-  { nome: 'Helena Prado',     idade: 21, curso: 'Python',     notaFinal: 5.8 },
-  { nome: 'Otávio Reis',      idade: 18, curso: 'Java',       notaFinal: 7.9 },
-  { nome: 'Marina Coutinho',  idade: 26, curso: 'JavaScript', notaFinal: 9.6 },
-  { nome: 'Diego Salles',     idade: 20, curso: 'Python',     notaFinal: 6.9 },
+  { nome: 'Lívia Andrade',    idade: 19, curso: 'Protótipo',  notaFinal: 8.7 },
+  { nome: 'Rafael Tavares',   idade: 22, curso: 'Mecânico',   notaFinal: 6.4 },
+  { nome: 'Beatriz Moura',    idade: 17, curso: 'Engenheiro', notaFinal: 9.3 },
+  { nome: 'Caio Fernandes',   idade: 24, curso: 'Endurance',  notaFinal: 7.0 },
+  { nome: 'Helena Prado',     idade: 21, curso: 'Protótipo',  notaFinal: 5.8 },
+  { nome: 'Otávio Reis',      idade: 18, curso: 'Mecânico',   notaFinal: 7.9 },
+  { nome: 'Marina Coutinho',  idade: 26, curso: 'Protótipo',  notaFinal: 9.6 },
+  { nome: 'Diego Salles',     idade: 20, curso: 'Endurance',  notaFinal: 6.9 },
 ];
 
 $('#btn-demo').addEventListener('click', function () {

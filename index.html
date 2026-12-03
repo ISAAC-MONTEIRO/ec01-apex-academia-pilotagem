@@ -94,8 +94,8 @@
 
       <div class="ticker" aria-label="Avisos da academia">
         <div class="ticker__track">
-          <span>Inscrições do grid abertas</span><span>Nota mínima para aprovação: 7,0</span><span>Três cursos, três compostos</span><span>Dados guardados apenas nesta sessão</span>
-          <span aria-hidden="true">Inscrições do grid abertas</span><span aria-hidden="true">Nota mínima para aprovação: 7,0</span><span aria-hidden="true">Três cursos, três compostos</span><span aria-hidden="true">Dados guardados apenas nesta sessão</span>
+          <span>Inscrições do grid abertas</span><span>Nota mínima para aprovação: 7,0</span><span>Quatro cursos, quatro compostos</span><span>Dados guardados apenas nesta sessão</span>
+          <span aria-hidden="true">Inscrições do grid abertas</span><span aria-hidden="true">Nota mínima para aprovação: 7,0</span><span aria-hidden="true">Quatro cursos, quatro compostos</span><span aria-hidden="true">Dados guardados apenas nesta sessão</span>
         </div>
       </div>
     </section>
@@ -226,7 +226,7 @@
         <div class="cursos__intro">
           <header class="claim">
             <p class="eyebrow"><b>Cursos</b> da academia_</p>
-            <h2 class="h2" id="cursos-title">Três cursos. <span class="light">Um composto de pneu para cada um.</span></h2>
+            <h2 class="h2" id="cursos-title">Quatro cursos. <span class="light">Um composto de pneu para cada um.</span></h2>
           </header>
           <p class="lead">No grid, a cor do pneu ao lado do nome indica em que curso o aluno está.</p>
           <svg class="circuit" viewBox="0 0 620 320" role="img" aria-label="Traçado de circuito ilustrativo com um carro dando voltas">
@@ -241,23 +241,29 @@
         </div>
 
         <div class="tyres" data-stagger>
-          <article class="tyre-card" style="--tyre: var(--soft)">
+          <article class="tyre-card" style="--tyre: var(--inter)">
             <span class="tyre-card__icon" aria-hidden="true"></span>
-            <p class="tyre-card__comp">Composto macio</p>
-            <h3 class="h3">JavaScript</h3>
-            <p>O curso de entrada, que rende rápido nas primeiras voltas: páginas e aplicações web do zero.</p>
-          </article>
-          <article class="tyre-card" style="--tyre: var(--medium)">
-            <span class="tyre-card__icon" aria-hidden="true"></span>
-            <p class="tyre-card__comp">Composto médio</p>
-            <h3 class="h3">Python</h3>
-            <p>Equilíbrio entre ritmo e duração: análise de dados, automação e leitura de telemetria.</p>
+            <p class="tyre-card__comp">Composto intermediário</p>
+            <h3 class="h3">Mecânico</h3>
+            <p>Funciona em qualquer condição de pista: preparação do carro, troca de pneus no pit stop e manutenção entre as sessões.</p>
           </article>
           <article class="tyre-card" style="--tyre: var(--hard)">
             <span class="tyre-card__icon" aria-hidden="true"></span>
             <p class="tyre-card__comp">Composto duro</p>
-            <h3 class="h3">Java</h3>
-            <p>Para stints longos: sistemas grandes, orientação a objetos e serviços de back-end.</p>
+            <h3 class="h3">Endurance</h3>
+            <p>Para stints longos: provas de várias horas, revezamento de pilotos e gestão de combustível e de pneus.</p>
+          </article>
+          <article class="tyre-card" style="--tyre: var(--soft)">
+            <span class="tyre-card__icon" aria-hidden="true"></span>
+            <p class="tyre-card__comp">Composto macio</p>
+            <h3 class="h3">Protótipo</h3>
+            <p>Desempenho máximo na volta lançada: pilotagem de protótipos, aerodinâmica, frenagem e traçado.</p>
+          </article>
+          <article class="tyre-card" style="--tyre: var(--medium)">
+            <span class="tyre-card__icon" aria-hidden="true"></span>
+            <p class="tyre-card__comp">Composto médio</p>
+            <h3 class="h3">Engenheiro</h3>
+            <p>Equilíbrio entre ritmo e análise: telemetria, acerto do carro e estratégia de corrida.</p>
           </article>
         </div>
       </div>
@@ -320,9 +326,10 @@
           <div class="select">
             <select id="curso" name="curso" required>
               <option value="" disabled selected>Selecione o curso</option>
-              <option value="JavaScript">JavaScript</option>
-              <option value="Python">Python</option>
-              <option value="Java">Java</option>
+              <option value="Mecânico">Mecânico</option>
+              <option value="Endurance">Endurance</option>
+              <option value="Protótipo">Protótipo</option>
+              <option value="Engenheiro">Engenheiro</option>
             </select>
           </div>
           <p class="field__error" id="curso-erro" aria-live="polite"></p>
